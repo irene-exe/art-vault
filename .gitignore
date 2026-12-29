@@ -1,6 +1,7 @@
 # Created by https://www.gitignore.io
 .venv/
 .env
+/artvault
 
 ### OSX ###
 .DS_Store
